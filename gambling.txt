@@ -89,6 +89,7 @@
 ||win79.app^
 ||winvn.app^
 ||codere.bet.ar^
+||zbet.archi^
 ||9bet.army^
 ||du88.art^
 ||hbet.art^
@@ -1466,6 +1467,7 @@
 ||highlifebingo.com^
 ||highroller.com^
 ||hippobingo.com^
+||hitam8.com^
 ||hitclub.com^
 ||hitclubchinhhang.com^
 ||hititbet.com^
@@ -2121,6 +2123,7 @@
 ||quaysogame.com^
 ||queenvegas.com^
 ||quickraiseup.com^
+||quyquytam8.com^
 ||racebets.com^
 ||rajahbet.com^
 ||rb88.com^
@@ -2644,6 +2647,7 @@
 ||yule12888.com^
 ||zalomomo.com^
 ||zbet.com^
+||zbetchinhhang.com^
 ||zenitbet.com^
 ||zet88.com^
 ||zo88.com^
@@ -2855,6 +2859,7 @@
 ||lu88.foo^
 ||xibet.foo^
 ||go88.food^
+||huvip.food^
 ||vua88.food^
 ||du88.football^
 ||pub88.forum^
@@ -3751,6 +3756,7 @@
 ||maxbet.rs^
 ||gemwin.rsvp^
 ||stoloto.ru^
+||fo88.rugby^
 ||789bet.run^
 ||ae888.run^
 ||m88.run^
@@ -3839,6 +3845,7 @@
 ||hitclub.su^
 ||11win.support^
 ||tx88.support^
+||huvip.surf^
 ||789.sx^
 ||789club.sx^
 ||five88.sx^
